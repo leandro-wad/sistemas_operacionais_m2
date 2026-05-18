@@ -1,0 +1,7 @@
+# Jantar dos Filósofos — parâmetros
+# Um valor por linha (linhas com # são ignoradas)
+
+5       # número de filósofos  (N >= 3)
+15      # duração da simulação em segundos
+1000     # tempo mínimo para pensar/comer (ms)
+1500     # tempo máximo para pensar/comer (ms)
